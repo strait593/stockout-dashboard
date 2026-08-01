@@ -17,7 +17,11 @@ st.set_page_config(
 st.markdown("""
     <style>
     .main { background-color: #f8f9fa; }
-    .stMetric { background-color: #ffffff; padding: 15px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .stMetric { padding: 15px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .stMetric:nth-child(1) { background-color: #dbeafe; }
+    .stMetric:nth-child(2) { background-color: #fce7f3; }
+    .stMetric:nth-child(3) { background-color: #dcfce7; }
+    .stMetric:nth-child(4) { background-color: #fef3c7; }
     </style>
 """, unsafe_allow_html=True)
 
